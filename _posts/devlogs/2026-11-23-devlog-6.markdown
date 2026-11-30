@@ -1,0 +1,33 @@
+---
+layout: post
+title:  "[ Devlog 6 ] Growing rocks and forming grass"
+date:   2026-11-30
+categories: devlog
+---
+# A short update
+This week's development was cut short by the yearly turkey-eating day, so I got to take a little break for a bit. That's not to say that I did nothing, though.
+
+Spent my time this week making shaders and visuals for the landmass that I created last week. I spent the majority of my time creating the shader to procedurally generate the rock and grass textures. This makes it pretty easy to just drag & drop the material onto any arbitrarily shaped rock and give it some cool visuals. Here's what it looks like:
+
+{:refdef: style="text-align: center;"}
+![A sea stack with grass, side view](/assets/images/sea_stack1.png)
+![A sea stack with grass, top view](/assets/images/sea_stack2.png)
+{: refdef}
+
+I'm not doing a techinical explanation this week because I don't feel like it. Oops!
+
+I tried to achieve some vertical layering with the rock, and most upward-facing planes on the rock have some grass dappled on it. The hardest part about this was getting it to a point where I think it would coordinate well with the stylized cel-shaded look, with sharp edges between colors. For inspiration, I found [this sick blog](https://lookingnorth.blog/2022/03/extreme-shepherding/) that details shepherding on sea stacks north of the Faroe Islands.
+
+{:refdef: style="text-align: center;"}
+![Stakkurin, a sea stack located north of the Faroe Islands.](/assets/images/stakkurin.jpg)
+{: refdef}
+
+I gotta say though, the Faroe Islands are awesome. You're telling me there's a gathering of broken islands and sea stacks in the middle of the Atlantic ocean, and about 50,000 people live there? Sign me up. Makes me think I was born in the wrong place. A part of me wants to just drop everything and move there. As with everything though, the idea is probably more attractive than actually doing it.
+
+I have a feeling that much of my inspiration for some of these sea stacks will come from the Faroe Islands. It's just such a cool place.
+
+# Next week
+Next week I want to create foliage props and start working on structures. I'm probably just going to block them out, there's no need to get super detailed with the houses just yet. I'll probably use some tool to place the foliage randomly. Hopefully this sea stack will be more alive in the coming weeks.
+
+# AI disclosure
+No AI was used in any way in the development of this game, or in the writing of any of my devlogs. I personally find AI to be corrosive to my enjoyment of the development process and degrades the quality of player experience.
