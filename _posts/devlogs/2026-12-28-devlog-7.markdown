@@ -1,0 +1,33 @@
+---
+layout: post
+title:  "[ Devlog 7 ] Chasing perfection"
+date:   2026-12-28
+categories: devlog
+---
+# A whole month of almost nothing
+There is a whole month's worth of time between this devlog and the last, so I'm sure you're wondering why. TL;DR: I got tired of working on the game because I am a perfectionist.
+
+I am pretty hard on myself and my work. To a certain degree, I think that this is beneficial. When I make something, I have standards as high as I think is possible for me. Usually, these standards are just outside of my current capabilities. I'm always pushing myself.
+
+Unfortunately this standard persists for stuff that I've already done. This means that even the animations that I did previously, the modeling, and even the code have all come under renewed scrutiny. The animations are too stiff, the modeling too simplistic, and the code doesn't handle slopes well enough. Sure enough, I found myself under a lot of pressure to redo *everything*.
+
+But part of that thinking also caused me to *hate* my work and my inability to make it exactly as I wanted. That feeling eventually made me not want to work on the game at all anymore, and thus no devlogs came about.
+
+# A better plan
+Clearly *something* had to change, so I made a plan.
+
+Up until this point I've largely been working on the fly, without documentation or planning really of any kind. Just, "hey I need this thing, so I'm gonna do it" sort of mentality. I think that works for smaller projects, but since I'm going to be working on this much longer I need something more structured.
+
+I threw together a sketch for the world map and started documenting ideas for some characters in the game. My friend also helped by providing some cool ideas for areas and bird characters (thanks, Jake). From this point forward, I'm going to be working off of a plan. Even a loose plan is better than none.
+
+But how does that help with the perfectionism? I think having a plan and sticking to it is good, because it causes me to focus less on the tiny details. When I have a broad plan, I don't have to worry as much about the incredibly small details because I'll understand the scope better.
+
+It's hard to put into words properly, but that's the gist of it.
+
+# This week
+Ultimately I do think that giving existing assets a touch-up will be good. For now, I would like to get more novel content, though. I want to start building out the world so that Mavi has a place to play in.
+
+So I guess this week I'm going to make a bunch of sea rocks. Yay!
+
+# AI disclosure
+No AI was used in any way in the development of this game, or in the writing of any of my devlogs. AI is anathema to human art, communication, and growth.
